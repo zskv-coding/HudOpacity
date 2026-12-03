@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "hudopactity",
+  "version": "1.0",
+  "name": "Hud Opacity",
+  "description": "Fades the hotbar, hearts, hunger, armor, XP/locator bar and XP level when you haven't switched hotbar slots for a while, like Xbox Edition.",
+  "authors": ["zskv"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.zskv.hudopactity.client.HudopactityClient"
+    ],
+    "sodium:config_api_user": [
+      "com.zskv.hudopactity.client.compat.SodiumCompat"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "hudopactity.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": "*"
+  }
+}

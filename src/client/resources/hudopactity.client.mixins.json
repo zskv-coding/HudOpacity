@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.zskv.hudopactity.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GuiItemRenderStateMixin",
+    "GuiRendererMixin",
+    "GuiRenderStateMixin",
+    "GuiTextRenderStateMixin",
+    "VideoSettingsScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

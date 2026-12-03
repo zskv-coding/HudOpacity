@@ -1,0 +1,5 @@
+{
+  "options.hudopactity.inactive_opacity": "HUD Inactive Opacity",
+  "options.hudopactity.inactive_opacity.tooltip": "How visible the hotbar, hearts, hunger, armor and XP bar are after you haven't switched hotbar slots for a while. 0% hides them completely.",
+  "hudopactity.sodium.page": "Hud Opacity"
+}
