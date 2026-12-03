@@ -1,4 +1,4 @@
-package com.zskv.hudopactity.mixin.client;
+package com.zskv.hudopactity.client.mixin;
 
 import com.zskv.hudopactity.client.HudOpacityState;
 import net.minecraft.client.renderer.state.gui.GuiTextRenderState;
